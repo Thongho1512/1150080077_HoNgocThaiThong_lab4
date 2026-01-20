@@ -1,0 +1,13 @@
+D:\SOFTWARETESTING\buoi4\baitap\baitaptulam_organization\baitaptulam_organization\bin\Debug\baitaptulam_organization.exe.config
+D:\SOFTWARETESTING\buoi4\baitap\baitaptulam_organization\baitaptulam_organization\bin\Debug\baitaptulam_organization.exe
+D:\SOFTWARETESTING\buoi4\baitap\baitaptulam_organization\baitaptulam_organization\bin\Debug\baitaptulam_organization.pdb
+D:\SOFTWARETESTING\buoi4\baitap\baitaptulam_organization\baitaptulam_organization\bin\Debug\System.Data.SqlClient.dll
+D:\SOFTWARETESTING\buoi4\baitap\baitaptulam_organization\baitaptulam_organization\bin\Debug\System.Data.SqlClient.xml
+D:\SOFTWARETESTING\buoi4\baitap\baitaptulam_organization\baitaptulam_organization\obj\Debug\baitaptulam_organization.csproj.AssemblyReference.cache
+D:\SOFTWARETESTING\buoi4\baitap\baitaptulam_organization\baitaptulam_organization\obj\Debug\baitaptulam_organization.OrganizationForm.resources
+D:\SOFTWARETESTING\buoi4\baitap\baitaptulam_organization\baitaptulam_organization\obj\Debug\baitaptulam_organization.Properties.Resources.resources
+D:\SOFTWARETESTING\buoi4\baitap\baitaptulam_organization\baitaptulam_organization\obj\Debug\baitaptulam_organization.csproj.GenerateResource.cache
+D:\SOFTWARETESTING\buoi4\baitap\baitaptulam_organization\baitaptulam_organization\obj\Debug\baitaptulam_organization.csproj.CoreCompileInputs.cache
+D:\SOFTWARETESTING\buoi4\baitap\baitaptulam_organization\baitaptulam_organization\obj\Debug\baitaptu.C509FE53.Up2Date
+D:\SOFTWARETESTING\buoi4\baitap\baitaptulam_organization\baitaptulam_organization\obj\Debug\baitaptulam_organization.exe
+D:\SOFTWARETESTING\buoi4\baitap\baitaptulam_organization\baitaptulam_organization\obj\Debug\baitaptulam_organization.pdb
